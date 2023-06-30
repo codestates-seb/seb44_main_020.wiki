@@ -37,8 +37,8 @@ ex) [feat] Question Read 기능 구현<br>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-제목 예시) [BE] JWT 구현<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[FE] 마이페이지 구현<br><br>
+제목 예시) <br><br>[BE] JWT 구현<br>
+[FE] 마이페이지 구현<br><br>
 
 내용 예시) <br>
 
