@@ -37,10 +37,10 @@ ex) [feat] Question Read 기능 구현<br>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-제목 예시) <br><br>[BE] JWT 구현<br>
-[FE] 마이페이지 구현<br><br>
+ex) <br><br>[BE] JWT 구현<br>
+[FE] 마이페이지 구현<br>
 
-내용 예시) <br>
+---------------------------------------------
 
 Assignee : 김연우<br><br>
 
@@ -49,9 +49,9 @@ Task Description : <br>
 1. JWT 구현
 2. OAuth 구현 <br> <br>
 
-Date : 6월 30일(금)<br> <br>
+Date : 6월 30일(금)<br>
 
-
+-----------------------------------------
 라벨을 반드시 추가해주세요.
 </details>
 
