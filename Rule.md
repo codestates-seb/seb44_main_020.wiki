@@ -49,8 +49,8 @@ ex) [BE] JWT 구현<br>
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 main : 배포 브랜치<br>
-FE : 프론트엔드 브랜치<br>
-BE : 백엔드 브랜치<br>
+FE : 프론트엔드 dev 브랜치<br>
+BE : 백엔드 dev 브랜치<br>
 feat : 기능 개발 브랜치<br>
 ex) feat/yeonwoo
 </details>
