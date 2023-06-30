@@ -1,1 +1,1 @@
-Welcome to the seb44_main_020 wiki!
+프로젝트 기간 6/28 ~
