@@ -32,7 +32,7 @@ Summary <br><br>
 </details>
 
 <details>
-<summary>6월 30일(금)</summary>
+<summary>6월 30일(금) - 사용자 요구사항 정의서, 화면 정의서 회의</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 <br>
