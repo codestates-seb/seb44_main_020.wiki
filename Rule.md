@@ -40,7 +40,7 @@ ex) [feat] Question Read 기능 구현<br>
 [FE/BE] 내용<br><br>
 ex) [BE] JWT 구현<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[FE] 마이페이지 구현<br><br>
-태그를 반드시 추가해주세요.
+라벨을 반드시 추가해주세요.
 </details>
 
 <details>
