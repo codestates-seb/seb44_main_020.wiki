@@ -37,9 +37,21 @@ ex) [feat] Question Read 기능 구현<br>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-[FE/BE] 내용<br><br>
-ex) [BE] JWT 구현<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[FE] 마이페이지 구현<br><br>
+제목 예시) [BE] JWT 구현<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[FE] 마이페이지 구현<br><br>
+
+내용 예시) <br>
+
+Assignee : 김연우<br><br>
+
+Task Description : <br>
+
+1. JWT 구현
+2. OAuth 구현 <br> <br>
+
+Date : 6월 30일(금)<br> <br>
+
+
 라벨을 반드시 추가해주세요.
 </details>
 
@@ -51,6 +63,6 @@ ex) [BE] JWT 구현<br>
 main : 배포 브랜치<br>
 FE : 프론트엔드 dev 브랜치<br>
 BE : 백엔드 dev 브랜치<br>
-feat : 기능 개발 브랜치<br>
+feat : 기능 개발 브랜치<br><br>
 ex) feat/yeonwoo
 </details>
