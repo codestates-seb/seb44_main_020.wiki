@@ -70,7 +70,8 @@ ex) feat/yeonwoo/login
 -----------------------------------------
 <details>
 <summary>FE_CodeConvention</summary>
-# 코드컨벤션
+
+## 코드컨벤션
 
 ### Naming Convention
 
