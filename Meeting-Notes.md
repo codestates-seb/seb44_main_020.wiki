@@ -61,3 +61,55 @@ Summary <br><br>
 
 ## Week2 | 7/3 ~ 7/7
 
+<details>
+<summary>7월 3일(월) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+<br>
+Summary <br><br>
+
+
+
+</details>
+
+<details>
+<summary>7월 4일(화) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+<br>
+Summary <br><br>
+
+
+
+</details>
+
+<details>
+<summary>7월 5일(수) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+<br>
+Summary <br><br>
+
+
+
+</details>
+
+<details>
+<summary>7월 6일(목) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+<br>
+Summary <br><br>
+
+
+
+</details>
+
+<details>
+<summary>7월 7일(금) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+<br>
+Summary <br><br>
+
+
