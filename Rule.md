@@ -29,7 +29,7 @@ ex) [feat] Question Read 기능 구현<br>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-ex)<br> <br> 
+ex)<br> 
 [feat] 로그인 기능 추가<br><br>
 
 
@@ -50,7 +50,7 @@ ex)<br> <br>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-ex) <br><br>[BE] JWT 구현<br>
+ex) <br>[BE] JWT 구현<br>
 [FE] 마이페이지 구현<br>
 
 ---------------------------------------------
