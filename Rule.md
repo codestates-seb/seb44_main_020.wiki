@@ -5,18 +5,18 @@
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-[feat] : 새로운 기능 추가<br>
-[fix] : 버그를 고친 경우<br>
-[design] : CSS 등 사용자 UI 디자인 변경<br>
-[style] : 코드 포맷변경, 세미콜론 누락, 코드 수정이 없는 경우<br>
-[refactor] : 프로덕션 코드 리팩토링할 경우<br>
-[comment] : 주석 추가 및 변경<br>
-[docs] : 문서를 수정한 경우<br>
-[test] : 테스트 코드 작업<br>
-[chore] : 빌드 테스트 업데이트, 패키지 매니저 설정<br>
-[rename] : 파일 혹은 폴더명 수정<br>
-[remove] : 삭제 작업<br>
-[init] : 브랜치 초기화 및 초기 세팅<br><br>
+- [feat] : 새로운 기능 추가<br>
+- [fix] : 버그를 고친 경우<br>
+- [design] : CSS 등 사용자 UI 디자인 변경<br>
+- [style] : 코드 포맷변경, 세미콜론 누락, 코드 수정이 없는 경우<br>
+- [refactor] : 프로덕션 코드 리팩토링할 경우<br>
+- [comment] : 주석 추가 및 변경<br>
+- [docs] : 문서를 수정한 경우<br>
+- [test] : 테스트 코드 작업<br>
+- [chore] : 빌드 테스트 업데이트, 패키지 매니저 설정<br>
+- [rename] : 파일 혹은 폴더명 수정<br>
+- [remove] : 삭제 작업<br>
+- [init] : 브랜치 초기화 및 초기 세팅<br><br>
 ex) [feat] Question Read 기능 구현<br>
 </details>
 
@@ -28,9 +28,16 @@ ex) [feat] Question Read 기능 구현<br>
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 ex)<br> <br> 
-[feat] 로그인 기능 추가<br>
+[feat] 로그인 기능 추가<br><br>
 
----------------------------------------------
+
+![keychanges](https://github.com/codestates-seb/seb44_main_020/assets/64067205/cfa7e7d5-055a-42d0-bbd4-07a275e60e81)
+
+-----------------------------------------
+
+* 테스트 완료 후 PR 해주세요.<br>
+* PR의 크기가 커지지 않도록 주의해주세요.
+
 
 </details>
 
