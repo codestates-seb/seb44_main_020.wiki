@@ -6,7 +6,7 @@
 * [Worklog](https://github.com/codestates-seb/seb44_main_020/wiki/Worklog)
 * [Retrospect](https://github.com/codestates-seb/seb44_main_020/wiki/Retrospect)
 
-### work
+### Work
 * [API Document](https://github.com/codestates-seb/seb44_main_020/wiki/API-Document)
 * [DB Schema](https://github.com/codestates-seb/seb44_main_020/wiki/DB-Schema)
 * [UI](https://github.com/codestates-seb/seb44_main_020/wiki/UI)
