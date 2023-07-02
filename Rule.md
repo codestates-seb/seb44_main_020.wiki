@@ -5,6 +5,7 @@
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
+
 - [feat] : 새로운 기능 추가<br>
 - [fix] : 버그를 고친 경우<br>
 - [design] : CSS 등 사용자 UI 디자인 변경<br>
@@ -16,7 +17,8 @@
 - [chore] : 빌드 테스트 업데이트, 패키지 매니저 설정<br>
 - [rename] : 파일 혹은 폴더명 수정<br>
 - [remove] : 삭제 작업<br>
-- [init] : 브랜치 초기화 및 초기 세팅<br><br>
+- [init] : 브랜치 초기화 및 초기 세팅<br>
+
 ex) [feat] Question Read 기능 구현<br>
 </details>
 
@@ -71,10 +73,12 @@ Date : 6월 30일(금)<br>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-main : 배포 브랜치<br>
-FE : 프론트엔드 dev 브랜치<br>
-BE : 백엔드 dev 브랜치<br>
-feat : 기능 개발 브랜치<br><br>
+
+- main : 배포 브랜치<br>
+- FE : 프론트엔드 dev 브랜치<br>
+- BE : 백엔드 dev 브랜치<br>
+- feat : 기능 개발 브랜치<br>
+
 ex) feat/yeonwoo/login
 </details>
 
