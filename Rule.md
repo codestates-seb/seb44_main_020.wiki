@@ -1,7 +1,7 @@
 
 
 <details>
-<summary>Git Commit Message</summary>
+<summary>Git Commit</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -23,10 +23,14 @@ ex) [feat] Question Read 기능 구현<br>
 
 
 <details>
-<summary>Git Pull Request Message</summary>
+<summary>Git Pull Request</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
+<br>
+ex)<br> 
+[feat] 로그인 기능 추가<br>
 
+---------------------------------------------
 
 </details>
 
