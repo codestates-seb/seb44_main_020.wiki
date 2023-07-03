@@ -46,7 +46,7 @@ ex)<br>
 
 
 <details>
-<summary>Git issue</summary>
+<summary>Git Issue</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
