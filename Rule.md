@@ -75,8 +75,7 @@ Date : 6월 30일(금)<br>
 <br>
 
 - main : 배포 브랜치<br>
-- FE : 프론트엔드 dev 브랜치<br>
-- BE : 백엔드 dev 브랜치<br>
+- dev :  dev 브랜치<br>
 - feat : 기능 개발 브랜치<br>
 
 ex) feat/yeonwoo/login
