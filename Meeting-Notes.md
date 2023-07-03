@@ -63,11 +63,12 @@
 ## Week2 | 7/3 ~ 7/7
 
 <details>
+
 <summary>7월 3일(월) - API 명세서 수정, 초기 세팅</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 ## Summary <br></br>
-</details>
+
 
 
 * 마이페이지 별점순 정렬을 후순위로 미뤘다.
@@ -87,6 +88,9 @@
 * 규모가 너무 크지 않게 기능별로 PR한다.
 * Milestone은 기능별로 생성하기로 결정했다.
 * FE/BE 초기 세팅을 완료했다.
+
+</details>
+
 <details>
 <summary>7월 4일(화) - </summary>
 
