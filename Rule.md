@@ -1,7 +1,7 @@
 
 
 <details>
-<summary>Git Commit</summary>
+<summary>Commit</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -25,7 +25,7 @@ ex) [feat] Question Read 기능 구현<br>
 
 
 <details>
-<summary>Git Pull Request</summary>
+<summary>Pull Request</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -46,7 +46,7 @@ ex)<br>
 
 
 <details>
-<summary>Git Issue</summary>
+<summary>Issue</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -69,7 +69,7 @@ Date : 6월 30일(금)<br>
 </details>
 
 <details>
-<summary>Git Branch</summary>
+<summary>Branch</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -82,7 +82,7 @@ ex) feat/yeonwoo/login
 </details>
 
 <details>
-<summary>Git Milestone</summary>
+<summary>Milestone</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
