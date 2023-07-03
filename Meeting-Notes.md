@@ -3,7 +3,7 @@
 <summary>6월 28일(수) - 아이디어 회의</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
-<h2>Summary</h2></br>
+<h2>Summary</h2><br/>
 <ul>
 <li>영화 분류/검색 기능 (장르, 나라, 연령 등)</li>
 <li>영화 추천 질문/답변 기능</li>
