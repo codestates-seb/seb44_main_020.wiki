@@ -93,12 +93,17 @@
 </details>
 
 <details>
-<summary>7월 4일(화) - </summary>
+<summary>7월 4일(화) - 개발 시작, Rule 숙지</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
-<br>
-Summary <br><br>
 
+
+## Summary <br>
+
+* 질문 수정 페이지를 추가하기로 결정했다.
+* FE, BE 초기 세팅을 마치고 개발을 시작했다.
+* Commit, PR, issue 등 정한 Rule이 아직 미숙해 실수가 있어 각각 더 신경 쓰기로 하였다.
+* [BE] 테이블, 칼럼, 변수 등 이름 규칙을 정하기로 했다.
 
 
 </details>
