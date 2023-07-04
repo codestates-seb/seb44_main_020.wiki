@@ -59,8 +59,9 @@ Assignee : 김연우<br><br>
 
 Task Description : <br>
 
-1. JWT 구현
-2. OAuth 구현 <br> <br>
+- [ ] JWT 구현
+- [ ] JWT 테스트
+
 
 Date : 6월 30일(금)<br>
 
