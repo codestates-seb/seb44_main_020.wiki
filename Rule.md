@@ -97,6 +97,8 @@ ex) [BE] JWT 구현<br>
 <details>
 <summary>FE_CodeConvention</summary>
 
+<br>
+
 ## 코드컨벤션
 
 ### Naming Convention
@@ -179,5 +181,33 @@ import 요소들은 구조분해할당 방식으로 호출, 각 요소별 정렬
 
  1. 상태 변수 2. 함수 3. 이벤트 핸들러 4. useEffect 5. return
 
+
+</details>
+
+<details>
+<summary>BE_CodeConvention</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+<br>
+
+## 변수명
+- 변수명은 ERD와 동일하게 작성한다.
+- 시작은 소문자, 두 번째 단어부터는 대문자로 시작한다. (ex: viewCount) <br><br>
+
+## 테이블명
+- 일반적으로 테이블명은 복수형을 사용한다. (ex: @Table(name = "members"))
+- 복합 단어로 구성된 경우 스네이크 케이스를 사용한다. (ex: @Table(name = "movie_staffs")) <br><br>
+
+## 컬럼명
+- 컬럼명은 소문자를 사용하고, 복합 단어로 구성된 경우 스네이크 케이스를 사용한다. (ex: @Column(name= "member_id")) 
+- 의미를 명확하게 전달할 수 있도록 간결하고 명료하게 작성한다. <br><br>
+
+## 주석
+- 코드상 변경 및 주의 부분은 주석을 추가한다.
+- 주석은 명확하고 간결하게 작성한다. <br><br>
+
+## 상수
+- 상수는 대문자로 작성한다.
+- 복합 단어로 구성된 경우 스네이크 케이스를 사용한다. (ex: private static final int MAX_RETRY_COUNT = 3)
 
 </details>
