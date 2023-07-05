@@ -110,11 +110,16 @@
 </details>
 
 <details>
-<summary>7월 5일(수) - </summary>
+<summary>7월 5일(수) - 개발 진행</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 <br>
-Summary <br><br>
+
+## Summary <br><br>
+
+* API 명세서 수정 요청 (toWatch-id -> movie-id)
+* 내일부터 ToDo 리스트 작성
+* 배우, 제작진 프로필 이미지 구현을 후순위로 미뤘다.
 
 
 
