@@ -131,13 +131,23 @@
 </details>
 
 <details>
-<summary>7월 6일(목) - </summary>
+<summary>7월 6일(목) - 개발 진행, 배포 일정</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
+
+
+## Summary <br>
 <br>
-Summary <br><br>
 
+* [FE] axios 유지, tsx -> tx 확장자 변경, next.js로 변경, redux-toolkit 유지
+* [BE] 반드시 로컬에서 테스트해보고 PR 해야 함.
+* API 명세서 수정 요청 '-' -> '_'
+* 다음주에 서버 배포 시도 
+* 스태프 수 최대 8명
+* 코멘트 페이지네이션을 어떻게 처리할지 고민 -> 일단 무한 스크롤로 결정
+* 내일 1차 개발자 테스트 체크리스트 작성
 
+<br>
 
 </details>
 
