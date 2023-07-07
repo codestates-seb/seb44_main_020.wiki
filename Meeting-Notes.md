@@ -113,7 +113,7 @@
 </details>
 
 <details>
-<summary>7월 5일(수) - 개발 진행</summary>
+<summary>7월 5일(수) - 개발 진행 및 수정</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
@@ -152,10 +152,93 @@
 </details>
 
 <details>
-<summary>7월 7일(금) - </summary>
+<summary>7월 7일(금) - 개발 진행 및 수정</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
+
+## Summary <br>
 <br>
-Summary <br><br>
+
+* 질문 작성 페이지로 바로 이동하지 않고, 질문 리스트로 이동 후 글 작성으로 이동하도록 수정
+* 질문 조회 페이지네이션 -> 페이지당 데이터 10개
+* 화면에서 회원가입 삭제
+* 코멘트 페이지네이션 처리 방법 고민
+* 코멘트, 댓글, 답변에서 프로필 클릭시 해당 멤버 조회 페이지로 이동
+* 다음주 수요일 쯤 배포 시도, AWS IAM 계정 필요
+
+<br>
+
+</details>
+
+## Week3 | 7/10 ~ 7/14
+
+<details>
+
+<summary>7월 10일(월) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+## Summary <br></br>
+
+<br>
 
 
+</br>
+
+
+<br>
+</details>
+
+<details>
+<summary>7월 11일(화) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+
+## Summary <br>
+<br>
+
+
+
+<br>
+</details>
+
+<details>
+<summary>7월 12일(수) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+
+## Summary <br>
+<br>
+
+
+
+<br>
+</details>
+
+<details>
+<summary>7월 13일(목) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+
+## Summary <br>
+<br>
+
+
+
+<br>
+
+</details>
+
+<details>
+<summary>7월 14일(금) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+## Summary <br>
+<br>
+
+
+
+<br>
