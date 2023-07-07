@@ -20,6 +20,9 @@
 - [init] : 브랜치 초기화 및 초기 세팅<br>
 
 ex) [feat] Question Read 기능 구현<br>
+
+<br>
+
 </details>
 
 
@@ -40,6 +43,7 @@ ex)<br>
 * 테스트 완료 후 PR 해주세요.<br>
 * PR의 크기가 커지지 않도록 주의해주세요.
 
+<br>
 
 </details>
 
@@ -66,7 +70,11 @@ Task Description : <br>
 Date : 6월 30일(금)<br>
 
 -----------------------------------------
-라벨을 반드시 추가해주세요.
+* 라벨을 추가해주세요.
+* 개발 전 반드시 이슈를 생성해주세요.
+
+<br>
+
 </details>
 
 <details>
@@ -80,6 +88,11 @@ Date : 6월 30일(금)<br>
 - feat : 기능 개발 브랜치<br>
 
 ex) feat/yeonwoo/login
+
+* merge한 브랜치는 삭제해주세요.
+
+<br>
+
 </details>
 
 <details>
