@@ -8,9 +8,11 @@
 <ul>
 <li><b>Position</b> : Front-end<br><br></li>
 <li><b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br></li>
-<li><b>Works</b> : <br><br>
+<li><b>Works</b> : 
 <ol>
-<li></li>
+<li>MainPage구현</li>
+<li>MyPage 구현</li>
+<li>MovieDetail 페이지 구현</li>
 </ol></li>
 </ul>
 
