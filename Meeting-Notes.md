@@ -174,10 +174,20 @@
 
 <details>
 
-<summary>7월 10일(월) - </summary>
+<summary>7월 10일(월) - Sprint 1 종료, 회고 작성</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
+
 ## Summary <br></br>
+<br>
+
+* Sprint 1 종료, 각자 wiki에 회고 작성
+* 사용한 브랜치 제거하기
+* AWS, IAM 계정 및 MFA 설정 요청
+* Member nickname -> name 수정
+* [BE]맡은 부분에서 멘토링 질문 작성
+* [BE]패키지 구조 정리하기(Global, Module)
+
 
 <br>
 
