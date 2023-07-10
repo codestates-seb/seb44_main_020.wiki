@@ -185,8 +185,8 @@
 * 사용한 브랜치 제거하기
 * AWS, IAM 계정 및 MFA 설정 요청
 * Member nickname -> name 수정
-* [BE]맡은 부분에서 멘토링 질문 작성
-* [BE]패키지 구조 정리하기(Global, Module)
+* [BE] 맡은 부분에서 멘토링 질문 작성
+* [BE] 패키지 구조 정리하기(Global, Module)
 
 
 <br>
