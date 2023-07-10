@@ -10,7 +10,12 @@
 <li><b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br></li>
 <li><b>Works</b> : 
 <ol>
-<li>페이지 UI 구성, 구현</li>
+<li>페이지 UI 구성, 피그마를 이용해 구현</li>
+<ul>
+<li>메인 페이지</li>
+<li>질문 상세 페이지</li>
+<li>질문 리스트 페이지</li>
+</ul>
 <li>MainPage구현</li>
 <li>MyPage 구현</li>
 <li>MovieDetail 페이지 구현</li>
