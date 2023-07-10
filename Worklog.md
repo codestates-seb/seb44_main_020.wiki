@@ -10,6 +10,7 @@
 <li><b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br></li>
 <li><b>Works</b> : 
 <ol>
+<li>페이지 UI 구성, 구현</li>
 <li>MainPage구현</li>
 <li>MyPage 구현</li>
 <li>MovieDetail 페이지 구현</li>
