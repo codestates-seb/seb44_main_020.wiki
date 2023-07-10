@@ -10,7 +10,7 @@
 <li><b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br></li>
 <li><b>Works</b> : 
 <ol>
-<li>페이지 UI 구성, 피그마를 이용해 구현
+<li>페이지 UI 구성, 피그마를 이용해 프로토타입 구현
 <ul>
 <li>메인 페이지</li>
 <li>질문 상세 페이지</li>
