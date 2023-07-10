@@ -6,7 +6,7 @@
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 > Position :Front-end<br><br>
-<b>Stack<b>:Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br>
+<b>Stack</b>:Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br>
 > Works : <br><br>
 1. 
 
