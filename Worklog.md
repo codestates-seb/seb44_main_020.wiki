@@ -7,7 +7,7 @@
 <br>
 <ul>
 <li><b>Position</b> : Front-end<br><br></li>
-<li><b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br></li>
+<li><b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components <br><br></li>
 <li><b>Works</b> : 
 <ol>
 <li>페이지 UI 구성, 피그마를 이용해 프로토타입 구현
