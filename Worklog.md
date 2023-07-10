@@ -6,10 +6,12 @@
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 <ul>
-<li><b>Position</b> :Front-end<br><br></li>
-<li><b>Stack</b>: Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br></li>
-<li><b>Works</b> : <br><br></li>
-1. 
+<li><b>Position</b> : Front-end<br><br></li>
+<li><b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled-components <br><br></li>
+<li><b>Works</b> : <br><br>
+<ol>
+<li></li>
+</ol></li>
 </ul>
 
 
