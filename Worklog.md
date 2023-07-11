@@ -22,7 +22,12 @@
      * 볼영화 섹션에서 사용될 때, (마이페이지의 삭제 버튼을 누르면) 삭제 아이콘 노출
   * styled-components의 ThemeProvider 적용 
      *  컴포넌트의 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 함
-
+3. MainPage
+    * 페이지 UI 구현
+    * 자동 재생되는 캐러셀 슬라이더 구현
+      * react-slick 라이브러리 사용
+4. MyPage 
+5. MovieDetail Page
 </details>
 
 <details>
