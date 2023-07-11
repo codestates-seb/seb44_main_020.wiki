@@ -11,9 +11,6 @@
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 
-# This is a H1
-## This is a H2
-### This is a H3
 #### This is a H4
 ##### This is a H5
 ###### This is a H6
