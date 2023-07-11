@@ -4,10 +4,10 @@
 <summary>안현지</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-**Position** : Front-end <br>
-**Stack** : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components <br>
-#### Works
-
+**Position** : Front-end <br><br>
+**Stack** : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components <br><br>
+**Works** :
+1. 페이지 UI 구성
 
 <b>Position</b> : Front-end<br><br></li>
 <b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components <br><br></li>
