@@ -6,13 +6,15 @@
 <!-- summary 아래 한칸 공백 두어야함 -->
 <ul>
 <li>
-**Position** : Front-end  
+<b>Position</b> : Front-end  
 </li> 
 <li>
 <b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
 </li>
 <li> 
-**Works** :
+<b>Works</b> :
+<ol>
+<li>페이지 UI 구성, 피그마 이용해 프로토타입 구현</li>
 1. 페이지 UI 구성, 피그마 이용해 프로토타입 구현
 * 메인 페이지
 * 질문 상세 페이지
@@ -26,6 +28,7 @@
 
 3. MyPage 구현
 4. MovieDetail Page 구현
+</ol>
 </li>
 </ul>
 </details>
