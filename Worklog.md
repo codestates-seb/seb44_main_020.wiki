@@ -10,13 +10,6 @@
 <b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
 
 <b>Works</b> :
-<ol>
-<li>hi
-<ul>
-<li>hello</li>
-</ul>
-</li>
-</ol>
 
 
 </details>
