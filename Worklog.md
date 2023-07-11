@@ -11,15 +11,16 @@
 
 <b>Works</b> :
 1. 페이지 UI 구성, 피그마 이용해 프로토타입 구현
-  * 메인 페이지 
+* 메인 페이지 
 * 질문 상세 페이지
 * 질문 리스트 페이지
-MainPoster 컴포넌트
-props를 전달하여 조건부 렌더링
-컴포넌트의 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 styled-components의 ThemeProvider 적용<br>
-Mainpage
-페이지 UI 구현
-슬라이드 애니메이션 구현
+2. MainPoster 컴포넌트
+* props를 전달하여 조건부 렌더링
++ 기본
+* 컴포넌트의 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 styled-components의 ThemeProvider 적용<
+3. Mainpage
+* 페이지 UI 구현
+* 자동 재생되는 캐러셀 슬라이더 구현 (react-slick 라이브러리 사용)
 react-slick 라이브러리 사용
 MyPage
 MovieDetail Page 
