@@ -4,7 +4,10 @@
 <summary>안현지</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-#### position
+#### Position : Front-end
+#### Stack
+#### Works
+
 
 <b>Position</b> : Front-end<br><br></li>
 <b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components <br><br></li>
