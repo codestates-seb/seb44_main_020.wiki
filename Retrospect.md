@@ -267,9 +267,7 @@
 * Git hub 및 oauth+jwt 공부하기
 * 항상 Rule 생각하기
 <br>
-
 </details>
-
 <br>
 <details>
 <summary>Sprint2 (7/11~7/17)</summary>
