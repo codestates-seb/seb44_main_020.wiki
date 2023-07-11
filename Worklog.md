@@ -4,10 +4,10 @@
 <summary>안현지</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-**Position** : Front-end <br><br>
-**Stack** : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components <br><br>
+**Position** : Front-end   
+**Stack** : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components   
 **Works** :
-i. 페이지 UI 구성, 피그마 이용해 프로토타입 구현
+1. 페이지 UI 구성, 피그마 이용해 프로토타입 구현
 * 메인 페이지
 * 질문 상세 페이지
 * 질문 리스트 페이지
