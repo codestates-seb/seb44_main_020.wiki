@@ -237,6 +237,13 @@
 <summary>정민우</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
+
+<br>
+<details>
+<summary> Sprint1 (6/28~7/10)</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+
 ## Keep
 
 --------------------------------------------
@@ -260,13 +267,6 @@
 * Git hub 및 oauth+jwt 공부하기
 * 항상 Rule 생각하기
 <br>
-<details>
-<summary> Sprint1 (6/28~7/10)</summary>
-
-<!-- summary 아래 한칸 공백 두어야함 -->
-<br>
-
-
 
 </details>
 
@@ -276,9 +276,6 @@
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-
-
-
 </details>
 
 <br>
