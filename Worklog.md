@@ -10,11 +10,14 @@
 <b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
 
 <b>Works</b> :
-**** 페이지 UI 구성 및 피그마 이용해 프로토타입 구현
- * 메인 페이지
- * 질문 리스트 페이지
- * 질문 상세 페이지
+1. 페이지 UI 구성 및 피그마 이용해 프로토타입 구현
+  * 메인 페이지
+  * 질문 리스트 페이지
+  * 질문 상세 페이지
 2. MainPoster 컴포넌트
+  * props를 전달하여 조건부 렌더링
+  * 컴포넌트의 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 styled-components의 ThemeProvider 적용
+
 </details>
 
 <details>
