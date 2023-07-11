@@ -11,7 +11,14 @@
     * 메인 페이지
     * 질문 상세 페이지
     * 질문 리스트 페이지
-2. MainPage 구현
+2. MainPoster 컴포넌트
+    * 영화 포스터 + 제목 (기본)
+      - ㅇ
+    * 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 styled-components의 ThemeProvider 적용<br>
+3. MainCarousel
+    * 메인 페이지의 슬라이드 애니메이션 구현
+    * react-slick 라이브러리 사용
+
 3. MyPage 구현
 4. MovieDetail Page 구현
 
