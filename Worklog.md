@@ -4,8 +4,14 @@
 <summary>안현지</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
-**Position** : Front-end   
-**Stack** : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components   
+<ul>
+<li>
+**Position** : Front-end  
+</li> 
+<li>
+**Stack** : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
+</li>
+<li> 
 **Works** :
 1. 페이지 UI 구성, 피그마 이용해 프로토타입 구현
 * 메인 페이지
@@ -20,7 +26,8 @@
 
 3. MyPage 구현
 4. MovieDetail Page 구현
-
+</li>
+</ul>
 </details>
 
 <details>
