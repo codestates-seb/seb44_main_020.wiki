@@ -10,10 +10,12 @@
 <b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
 
 <b>Works</b> :
-1. 페이지 UI 구성, 피그마 이용해 프로토타입 구현
+<ol>
+<li> 페이지 UI 구성, 피그마 이용해 프로토타입 구현</li>
   * 메인 페이지 
     * 질문 상세 페이지
     * 질문 리스트 페이지
+</ol>
 2. MainPoster 컴포넌트
     * props를 전달하여 조건부 렌더링
       + 기본
