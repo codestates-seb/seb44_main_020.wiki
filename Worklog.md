@@ -17,7 +17,8 @@
 
 2. MainPoster 컴포넌트
   * props를 전달하여 조건부 렌더링
-  * 컴포넌트의 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 styled-components의 ThemeProvider 적용 <br>
+  * styled-components의 ThemeProvider 적용 
+     *  컴포넌트의 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 함
 
 </details>
 
