@@ -9,7 +9,7 @@
 **Position** : Front-end  
 </li> 
 <li>
-**Stack** : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
+<b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
 </li>
 <li> 
 **Works** :
