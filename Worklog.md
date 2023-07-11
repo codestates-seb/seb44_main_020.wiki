@@ -14,32 +14,29 @@
 <li> 
 <b>Works</b> :
 <ol>
-<li>페이지 UI 구성, 피그마 이용해 프로토타입 구현
-<ul>
-<li>메인 페이지</li>
-<li>질문 상세 페이지</li>
-<li>질문 리스트 페이지</li>
-</ul>
+<li>
+페이지 UI 구성, 피그마 이용해 프로토타입 구현
+* 메인 페이지
+* 질문 상세 페이지
+* 질문 리스트 페이지
 </li>
 <li> MainPoster 컴포넌트
-<ul>
-<li>props를 전달하여 조건부 렌더링</li>
-<li>질문 상세 페이지</li>
-<li>질문 리스트 페이지</li>
-</ul>
-</li>
-
 * props를 전달하여 조건부 렌더링
-* 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 styled-components의 ThemeProvider 적용<br>
-3. MainCarousel
-    * 메인 페이지의 슬라이드 애니메이션 구현
-    * react-slick 라이브러리 사용
-
-3. MyPage 구현
-4. MovieDetail Page 구현
+* 컴포넌트의 크기를 유동적으로 조정하여 여러 페이지에서 재사용할 수 있도록 styled-components의 ThemeProvider 적용<br>
+</li>
+<li> Mainpage
+* 페이지 UI 구현
+* 슬라이드 애니메이션 구현
+  + react-slick 라이브러리 사용
+</li>
+<li> MyPage
+</li>
+<li> MovieDetail Page 
+</li> 
 </ol>
 </li>
 </ul>
+
 </details>
 
 <details>
