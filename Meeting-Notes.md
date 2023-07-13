@@ -240,7 +240,7 @@
 </details>
 
 <details>
-<summary>7월 13일(목) - </summary>
+<summary>7월 13일(목) - AWS 세팅 </summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
@@ -248,6 +248,12 @@
 ## Summary <br>
 <br>
 
+* 가능한 페이지네이션을 적용할 것
+* 영화 상세 조회 코멘트 ID 추가
+* 영화 필터 화면 평균 별점 추가, 추후에 별점순 정렬 추가 가능
+* 볼 영화 추가 여부, 본 영화 추가 여부, 코멘트 좋아요 여부에 따라 화면이 달라야 됨, true/false로 넘겨줄 예정
+* EC2, RDS, 파라미터 스토어 세팅, 빌드까지 완료, SecurityConfiguration에서 에러
+* 파이프라인 구축 예정
 
 
 <br>
