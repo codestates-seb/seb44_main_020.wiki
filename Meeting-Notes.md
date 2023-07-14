@@ -261,7 +261,92 @@
 </details>
 
 <details>
-<summary>7월 14일(금) - </summary>
+<summary>7월 14일(금) - 첫 배포 테스트 </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+## Summary <br>
+<br>
+
+* Security 에러로 영화 상세 조회만 테스트 -> 성공
+* 다음주 월요일 전까지 각자 맡은 부분 테스트 준비
+* 명세서 상세하게 수정
+
+
+<br>
+
+</details>
+
+## Week4 | 7/17 ~ 7/21
+
+<details>
+
+<summary>7월 17일(월) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+## Summary <br></br>
+<br>
+
+
+
+<br>
+
+
+</br>
+
+
+<br>
+</details>
+
+<details>
+<summary>7월 18일(화) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+
+## Summary <br>
+<br>
+
+
+
+
+
+<br>
+</details>
+
+<details>
+<summary>7월 19일(수) - </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+
+## Summary <br>
+<br>
+
+
+
+<br>
+</details>
+
+<details>
+<summary>7월 20일(목) -  </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+
+## Summary <br>
+<br>
+
+
+
+
+<br>
+
+</details>
+
+<details>
+<summary>7월 21일(금) -  </summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
@@ -271,3 +356,4 @@
 
 
 <br>
+
