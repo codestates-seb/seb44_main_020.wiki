@@ -328,7 +328,7 @@
 </details>
 
 <details>
-<summary>7월 19일(수) - </summary>
+<summary>7월 19일(수) - AWS 비용 관련</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
@@ -336,6 +336,9 @@
 ## Summary <br>
 <br>
 
+* AWS Data Transfer 사용량이 높게 나옴.
+> 가능한 페이지네이션을 추가해야 함. <br>
+> 비용이 발생할 수 있음
 
 
 <br>
