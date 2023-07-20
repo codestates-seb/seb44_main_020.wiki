@@ -345,13 +345,19 @@
 </details>
 
 <details>
-<summary>7월 20일(목) -  </summary>
+<summary>7월 20일(목) - 배포 테스트 및 수정 </summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
 ## Summary <br>
 <br>
+
+* 프론트 Vercel로 배포
+> EC2는 HTTP, 프론트는 HTTPS -> 에러 // EC2 HTTP를 HTTPS로 설정해야함
+* 답변 영화 검색에 페이지네이션 적용
+* 주말에 인덱싱 적용해보기
+
 
 
 
