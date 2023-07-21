@@ -360,21 +360,48 @@
 
 
 
-
-
 <br>
 
 </details>
 
 <details>
-<summary>7월 21일(금) -  </summary>
+<summary>7월 21일(금) -  HTTPS 설정 및 도메인 구매 </summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 ## Summary <br>
 <br>
 
+* EC2 HTTPS 설정을 위해 도메인을 가비아에서 구매
+> moovda.com
+* Vercel, EC2 연결 실패
+* 체크리스트, README, 발표 영상, PT 등 과제 나누기
 
 
 <br>
 
+</details>
+
+
+## Week5 | 7/24
+
+
+<details>
+
+<summary>7월 24일(월) -  </summary>
+
+<!-- Summary 아래 한칸 공백 두어야함 -->
+
+## Summary <br></br>
+<br>
+
+
+
+<br>
+
+
+</br>
+
+
+<br>
+</details>
