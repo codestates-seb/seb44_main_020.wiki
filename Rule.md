@@ -1,7 +1,7 @@
 
 
 <details>
-<summary>Commit</summary>
+<summary><b>Commit</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -28,7 +28,7 @@ ex) [feat] Question Read 기능 구현<br>
 
 
 <details>
-<summary>Pull Request</summary>
+<summary><b>Pull Request</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -50,7 +50,7 @@ ex)<br>
 
 
 <details>
-<summary>Issue</summary>
+<summary><b>Issue</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -79,7 +79,7 @@ Date : 6월 30일(금)<br>
 </details>
 
 <details>
-<summary>Branch</summary>
+<summary><b>Branch</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -100,7 +100,7 @@ ex) feat/yeonwoo/login
 </details>
 
 <details>
-<summary>Milestone</summary>
+<summary><b>Milestone</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -112,7 +112,7 @@ ex) [BE] JWT 구현<br>
 
 <br> 
 <details>
-<summary>FE_CodeConvention</summary>
+<summary><b>FE_CodeConvention</b></summary>
 
 <br>
 
@@ -202,7 +202,7 @@ import 요소들은 구조분해할당 방식으로 호출, 각 요소별 정렬
 </details>
 
 <details>
-<summary>BE_CodeConvention</summary>
+<summary><b>BE_CodeConvention</b></summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
