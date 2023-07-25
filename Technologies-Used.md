@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white"  height="40"/>
 <img src="https://img.shields.io/badge/vercel-000000?style=flat&logo=vercel&logoColor=white"  height="40"/>
 
-<br><br><br>
+<br><br>
 
 # Backend
 <img src="https://img.shields.io/badge/Spring%20Boot-339933?style=flat-square&logo=springboot&logoColor=white" height="40" />
@@ -16,7 +16,7 @@
 <img src="https://img.shields.io/badge/OAuth2.0-2C2255?style=flat-square&logo=google&logoColor=white" height="40" />
 <img src="https://img.shields.io/badge/QueryDSL-00BFFF?style=flat-square&logo=qualcomm&logoColor=white" height="40" />
 
-<br><br><br>
+<br><br>
 
 # Deployment
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" height="40" />
@@ -25,7 +25,7 @@
 <img src="https://img.shields.io/badge/RDS-527FFF?style=flat-square&logo=amazonrds&logoColor=white" height="40" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="40" />
 
-<br><br><br>
+<br><br>
 
 # Project Management
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="40" />
