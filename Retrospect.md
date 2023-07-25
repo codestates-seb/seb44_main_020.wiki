@@ -1,4 +1,4 @@
-### FE
+### Frotend
 
 <details>
 <summary>안현지</summary>
@@ -161,7 +161,7 @@
 
 </details>
 
-### BE
+### Backend
 
 <details>
 <summary>김연우</summary>
