@@ -1,4 +1,4 @@
-### Frotend
+### Frontend
 
 <details>
 <summary>안현지</summary>
