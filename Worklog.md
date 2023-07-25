@@ -118,7 +118,7 @@
 
  <b>Position</b> : Backend
 
- <b>Stack</b> : 
+ <b>Stack</b> : Java, mySQL, AWS, Spring Boot JPA
 
  <b>Works</b> : 
 
