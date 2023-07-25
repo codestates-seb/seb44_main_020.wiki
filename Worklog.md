@@ -1,4 +1,4 @@
-### FE
+### Frontend
 
 <details>
 <summary>안현지</summary>
@@ -95,7 +95,7 @@
 
 </details>
 
-### BE
+### Backend
 
 <details>
 
