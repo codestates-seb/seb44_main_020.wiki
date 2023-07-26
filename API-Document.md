@@ -113,9 +113,33 @@
 </details>
 
 
+<br> 
 
+<details>
+<summary>COMMENT</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+<br>
+
+* 코멘트 작성
+
+![코멘트 작서이요](https://github.com/codestates-seb/seb44_main_020/assets/64067205/d338e137-1b2d-4d07-88b4-708c7610e7ce)
+
+![코멘트 작성 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/8b92f397-0d1f-4620-843d-435a814aecc6)
+
+* 코멘트 수정
+
+![코멘트 수정 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/f017f9aa-6d1f-4283-b672-008b3aa93a8b)
+
+![코멘트 수정 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/b475969e-3684-40e3-bb41-66797795e6fc)
+
+* 코멘트 삭제
+
+
+
+
+</details>
 
 
 <br> 
-
 
