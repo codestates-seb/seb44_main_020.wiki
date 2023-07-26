@@ -132,7 +132,7 @@
 4. Deployment
 
    * AWS EC2, RDS(MySQL) 세팅
-   * 로드밸런서, ROUTE 53, ACM을 이용하여 HTTPS 통신 허용
+   * 로드밸런서, ROUTE 53, ACM을 이용하여 HTTPS 요청 허용
    * 로드밸런서를 이용하여 Scale-out 적용 <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/AWS-Load-Balancer-d1ae72550d6a4248971d141fe56e2a64?pvs=4)>
 
 5. Documentation
