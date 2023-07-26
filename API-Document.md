@@ -24,7 +24,7 @@
 
 
 
-</details>
+</details> <br>
 
 <details>
 <summary>QUESTION</summary>
@@ -63,10 +63,58 @@
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 
+* 답변 작성
 
+![답변 작성 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/038d3ecd-5be2-4559-bf48-fa534aa869e2)
+
+![답변 작성 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/51581678-d232-4116-b04e-8a8913390afb)
+
+
+* 답변 수정
+
+![답변 수정1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/0e491f44-c9c8-4b69-aaaa-40ecfe87a118)
+
+![답변 수정 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/200c410b-7e8a-443b-8c49-6b96a27b3936)
+
+* 답변 삭제
+
+![답변 삭제 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/99b9e33b-4455-4de7-914d-dce2e2f319d1)
+
+![답변 수정 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/4be128dd-67ab-492e-8bb7-b28c82eb23f7)
 
 
 </details>
+
+<br> 
+
+<details>
+<summary>MOVIE</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+<br>
+
+* 영화 조회
+
+![영화 상세 조회](https://github.com/codestates-seb/seb44_main_020/assets/64067205/b6379c9a-23b0-4db4-a6c3-5f91d3ab5671)
+![영화 상세 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/1d58ab7b-5d31-4b4f-9d0a-e2fd8df6c41f)
+![영화 상세3](https://github.com/codestates-seb/seb44_main_020/assets/64067205/957236fe-340d-4b7c-b710-dbb5cfa54440)
+![영화 상세 4](https://github.com/codestates-seb/seb44_main_020/assets/64067205/6ce10c28-4b06-4fe2-ad81-7db1dbbbcda6)
+
+* 영화 필터 검색
+
+![영화 필터 검색 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/568b0415-397e-4d1d-9ba9-8e24ca14f877)
+![영화 필터 검색 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/54477ea9-3152-4030-9c10-7f6a92ff68b3)
+
+* 메인 화면 포스터
+
+![메인 화면 포스터](https://github.com/codestates-seb/seb44_main_020/assets/64067205/11f0a8a3-0dbd-47fb-b123-cd6caeb6fbe2)
+
+
+</details>
+
+
+
+
 
 <br> 
 
