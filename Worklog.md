@@ -191,7 +191,7 @@
 
  <b>Position</b> : Backend
 
- <b>Stack</b> : Java, Spring Boot, Spring Data JPA, mySQL 
+ <b>Stack</b> : Java, Spring Boot, Spring Data JPA, mySQL, Spring Security
 
  <b>Works</b> : 
 
