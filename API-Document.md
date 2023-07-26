@@ -135,6 +135,13 @@
 
 * 코멘트 삭제
 
+![코멘트 삭제 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/ef42d5d2-7ef4-4b47-84c6-27631d1ee45e)
+![코멘트 삭제 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/d8f74e00-d4e2-4f7c-83cc-a8a358f2fcf0)
+
+
+* 코멘트 좋아요
+
+![코멘트 좋아요](https://github.com/codestates-seb/seb44_main_020/assets/64067205/729de6fa-1bdd-4873-875a-f6833f2edfae)
 
 
 
@@ -142,4 +149,28 @@
 
 
 <br> 
+
+<details>
+<summary>TO WATCH</summary>
+
+<!-- summary 아래 한칸 공백 두어야함 -->
+<br>
+
+* 볼 영화 추가
+
+![볼영화추가1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/5f95a069-d0e5-43aa-891d-525444a2549c)
+
+![볼 영화 추가 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/33625663-61f2-4221-a3ca-a1c53aeea72d)
+
+* 볼 영화 삭제
+
+![볼 영화 삭제 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/7416bb41-6ae5-4168-ba56-28113e6f219b)
+
+![볼 영화 삭제 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/b7b435a0-cfca-4811-a492-2f390afa4cf7)
+
+
+
+
+
+</details>
 
