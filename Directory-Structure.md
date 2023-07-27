@@ -1,8 +1,6 @@
 # Frontend
 ```bash
 📦client
- ┣ .next
- ┣ node_modules
  ┣ 📂public
  ┃ ┣ next.svg
  ┃ ┗ vercel.svg
@@ -124,8 +122,6 @@
  ┣ .eslintrc.json
  ┣ .gitignore
  ┣ .prettierrc.json
- ┣ README.md
- ┣ next-env.d.ts
  ┣ next.config.js
  ┣ package-lock.json
  ┣ package.json
