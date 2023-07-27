@@ -85,16 +85,12 @@
 
 <br>
 
-<b>Position</b> : Frontend
+<b>Position</b> : Frontend  
 
-<b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components
+<b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components  
 
-<b>Works</b> :
+<b>Works</b> :
 
-    *     * 검색 페이지
-    *     * 로그인 페이지
-    *     * 헤더, 풋터
-    *     * 피그마
 1. 검색 페이지
     * API response에 담겨오는 params를 필터에 맞게 변경
         * 장르순, 국가순, 연령순, 별점순 필터 적용 
