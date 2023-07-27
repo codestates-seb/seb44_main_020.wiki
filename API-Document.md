@@ -22,6 +22,10 @@
 
 ![회원조회3](https://github.com/codestates-seb/seb44_main_020/assets/64067205/48d1c85a-d871-41e9-a644-cbf30570b4ad)
 
+* 회원 탈퇴
+
+![회탈](https://github.com/codestates-seb/seb44_main_020/assets/64067205/9abf278e-453d-4896-b344-b29246a4a2ff)
+
 
 
 </details> <br>
@@ -65,14 +69,16 @@
 
 * 답변 작성
 
-![답변 작성 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/038d3ecd-5be2-4559-bf48-fa534aa869e2)
+![답변작성 1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/0b20ccb3-632a-4052-b0fb-d0b90749c97a)
 
-![답변 작성 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/51581678-d232-4116-b04e-8a8913390afb)
+![답변작성2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/a793aa4a-9639-43ff-86da-9c50ee48e5da)
+
 
 
 * 답변 수정
 
-![답변 수정1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/0e491f44-c9c8-4b69-aaaa-40ecfe87a118)
+![답변수정1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/43c7ebd4-a3b7-4f54-a553-11ce0b800358)
+
 
 ![답변 수정 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/200c410b-7e8a-443b-8c49-6b96a27b3936)
 
