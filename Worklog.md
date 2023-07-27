@@ -114,11 +114,13 @@
     * 풋터에 팀원 깃헙 주소 url 연결
 4. Deployment
     * 1차 배포 Vercel 
-        * 깃헙 main 브런치에 연결 후 자동배포 적용
+        * 깃헙 dev 브런치에 연결 후 배포
     * 2차 배포 AWS S3 
         * HTTPS 이슈로 vercel에서 AWS S3로 변경
     * 3차 배포 Vercel
         * Next.js 정적파일로 build 이슈로 인해 다시 Vercel로 수정
+        * 깃헙 main 브런치에 자동배포 성공
+
 </details>
 
 ### Backend
