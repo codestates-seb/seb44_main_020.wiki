@@ -1,7 +1,8 @@
 # Frontend
 ```bash
-client
+📦client
  ┣ .next
+ ┣ node_modules
 ```
 
 # Backend
