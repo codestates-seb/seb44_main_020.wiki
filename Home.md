@@ -1,4 +1,4 @@
-# MoovDa WiKi | Project Record
+# MoovDa Wiki | Project Record
 
 ## Team
 
