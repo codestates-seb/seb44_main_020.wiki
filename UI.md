@@ -7,7 +7,7 @@
 
 
 
-</details>
+</details> <br>
 
 <details>
 <summary>Member Detail</summary>
@@ -19,7 +19,7 @@
 
 
 
-</details>
+</details> <br>
 
 <details>
 <summary>Movie Search</summary>
@@ -30,7 +30,7 @@
 
 
 
-</details>
+</details> <br>
 
 <details>
 <summary>Movie Detail</summary>
@@ -43,7 +43,7 @@
 ![영화 상세 2](https://github.com/codestates-seb/seb44_main_020/assets/64067205/75eef1c4-adcc-4533-b5e8-268236e50ed1)
 
 
-</details>
+</details> <br>
 
 <details>
 <summary>Question List</summary>
@@ -54,8 +54,8 @@
 ![질문 리스트 ui](https://github.com/codestates-seb/seb44_main_020/assets/64067205/ecfcffd8-1202-4ffb-8357-c474c221b0b5)
 
 
-
-</details>
+ 
+</details> <br>
 
 <details>
 <summary>Question Detail</summary>
@@ -70,7 +70,7 @@
 
 
 
-</details>
+</details> <br>
 
 <details>
 <summary>Answer Detail</summary>
