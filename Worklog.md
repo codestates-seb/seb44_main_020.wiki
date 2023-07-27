@@ -113,7 +113,13 @@ Works :
             * 로그아웃 아이콘 클릭 시 로그인 정보 삭제 후 로그인 아이콘으로 변경
     * 헤더에 로그인 정보 저장
     * 풋터에 팀원 깃헙 주소 url 연결
-
+4. Deployment
+    * 1차 배포 Vercel 
+        * 깃헙 main 브런치에 연결 후 자동배포 적용
+    * 2차 배포 AWS S3 
+        * HTTPS 이슈로 vercel에서 AWS S3로 변경
+    * 3차 배포 Vercel
+        * Next.js 정적파일로 build 이슈로 인해 다시 Vercel로 수정
 </details>
 
 ### Backend
