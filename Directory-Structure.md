@@ -1,5 +1,6 @@
 # Frontend
-
+client
+ ┣ .next
 
 # Backend
 
