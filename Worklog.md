@@ -85,9 +85,9 @@
 
 <br>
 
-Position : Frontend
-Stack : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components
-Works :
+<b>Position</b> : Frontend
+<b>Stack</b> : Typescript, ReactJS, NextJS, Redux Toolkit, Styled Components
+<b>Works</b> :
     *     * 검색 페이지
     *     * 로그인 페이지
     *     * 헤더, 풋터
