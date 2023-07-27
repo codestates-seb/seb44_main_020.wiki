@@ -69,11 +69,20 @@
 
  <b>Position</b> : Frontend
 
- <b>Stack</b> : 
+ <b>Stack</b> : Frontend
 
- <b>Works</b> : 
+ <b>Works</b> : Typescript, NextJs, ReactJs, Redux toolkit, Styled Component
 
-1. 
+1. 페이지 UI 구성 및 피그마 사용을 통한 프로토타입 구현 
+    * 영화 상세 페이지 초기 디자인
+    * 영화 코멘트 모달 
+    * 검색 페이지 초기 디자인 
+
+2. 질문 리스트 페이지
+    * UI 디자인 수정
+    * 질문 컴포넌트를 만들어 여러 질문 조회 기능 구현
+* 
+
 
 </details>
 
