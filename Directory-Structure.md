@@ -32,7 +32,16 @@
  ┃ ┃ ┃ ┃ ┣ 📂dto
  ┃ ┃ ┃ ┃ ┣ 📂exception
  ┃ ┃ ┃ ┃ ┗ 📂response
- ┃ ┃ ┃ ┗ 📂module
+ ┃ ┃ ┃ ┣ 📂module
+ ┃ ┃ ┃ ┃ ┣ 📂answer
+ ┃ ┃ ┃ ┃ ┣ 📂comment
+ ┃ ┃ ┃ ┃ ┣ 📂genre
+ ┃ ┃ ┃ ┃ ┣ 📂like
+ ┃ ┃ ┃ ┃ ┣ 📂member
+ ┃ ┃ ┃ ┃ ┣ 📂movie
+ ┃ ┃ ┃ ┃ ┣ 📂question
+ ┃ ┃ ┃ ┃ ┣ 📂staff
+ ┃ ┃ ┃ ┃ ┗ 📂watch
  ┃ ┃ ┗ 📂resources
  ┃ ┗ 📂test/java/moovda_project/moovda
  ┣ .gitignore
