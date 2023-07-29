@@ -179,7 +179,7 @@
 
 1. Movie
 
-    * OPEN API 이용하여 영화 데이터 DB 저장
+    * OPEN API 이용하여 영화 데이터 DB 저장 <[Go To Notion | About Thread](https://heathered-creek-b2a.notion.site/Thread-295e8ea37cd948999368418246dd3321?pvs=4)>
     * 영화 상세 페이지 구현
     * 장르, 나라, 연령, 별점 필터를 이용한 영화 검색 기능 구현(QueryDSL)
     * 메인 페이지 구현, GET 요청시 랜덤으로 영화 10개 응답    
