@@ -193,11 +193,11 @@
 
    * 보고 싶은 영화 기능 구현
    * 코멘트 작성 시 본 영화에 추가
-   * My page 볼 영화, 본 영화 리스트 구현
+   * My page 볼 영화, 본 영화 리스트
 
 4. Deployment
 
-   * AWS EC2(Ubuntu), RDS(MySQL) 세팅
+   * AWS EC2(Ubuntu), RDS(MySQL)를 통한 서버 배포
    * Load Balancer, ROUTE 53, ACM을 이용하여 HTTPS 요청 허용
    * Load Balancer를 이용하여 Scale-out 적용 <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/AWS-Load-Balancer-d1ae72550d6a4248971d141fe56e2a64?pvs=4)>
 
