@@ -197,7 +197,7 @@
 
 4. Deployment
 
-   * AWS EC2(Ubuntu), RDS(MySQL)를 통한 서버 배포
+   * 서버 배포(AWS EC2(Ubuntu), RDS(MySQL))
    * Load Balancer, ROUTE 53, ACM을 이용하여 HTTPS 요청 허용
    * Load Balancer를 이용하여 Scale-out 적용 <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/AWS-Load-Balancer-d1ae72550d6a4248971d141fe56e2a64?pvs=4)>
 
