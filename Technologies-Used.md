@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/Spring%20Security-339933?style=flat-square&logo=springsecurity&logoColor=white" height="40" /> <br>
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" height="40" />
 <img src="https://img.shields.io/badge/OAuth2.0-2C2255?style=flat-square&logo=google&logoColor=white" height="40" />
-<img src="https://img.shields.io/badge/QueryDSL-00BFFF?style=flat-square&logo=qualcomm&logoColor=white" height="40" />
+<img src="https://img.shields.io/badge/Querydsl-00BFFF?style=flat-square&logo=qualcomm&logoColor=white" height="40" />
 <img src="https://img.shields.io/badge/Tomcat-FF8800?style=flat-square&logo=apachetomcat&logoColor=white" height="40" />
 
 
