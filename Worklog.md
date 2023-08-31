@@ -197,7 +197,7 @@
 4. Deployment
 
    * 서버 배포(AWS EC2(Ubuntu), RDS(MySQL))
-   * Load Balancer를 이용하여 HTTPS 요청 허용
+   * Load Balancer를 이용하여 HTTPS 적용
    * Load Balancer를 이용하여 Scale-Out 적용 <[Go To Notion | Scale-Out과 Load Balancer](https://heathered-creek-b2a.notion.site/AWS-Load-Balancer-d1ae72550d6a4248971d141fe56e2a64?pvs=4)>
 
 5. Documentation
@@ -207,7 +207,7 @@
     * Scale-Out과 Load Balancer <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/Scale-Out-Load-Balancer-d1ae72550d6a4248971d141fe56e2a64)>
     * Thread에 대한 이해와 문제 해결 <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/Thread-295e8ea37cd948999368418246dd3321)>
     * Stream API와 for문 <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/Stream-API-for-c936932b451a40f2bfe114389388a5ff?pvs=4)>
-    * DB Read-Write <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/DB-Read-Write-99bceea727784288a510bfe70d012e95?pvs=4)>
+    * Index와 DB Replication <[Go To Notion | Record](https://heathered-creek-b2a.notion.site/DB-Read-Write-99bceea727784288a510bfe70d012e95?pvs=4)>
 
 </details>
 
