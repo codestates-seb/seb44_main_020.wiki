@@ -14,7 +14,7 @@
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" height="40" />
 <img src="https://img.shields.io/badge/OAuth2.0-2C2255?style=flat-square&logo=google&logoColor=white" height="40" />
 <img src="https://img.shields.io/badge/Querydsl-00BFFF?style=flat-square&logo=qualcomm&logoColor=white" height="40" />
-<img src="https://img.shields.io/badge/Tomcat-FF8800?style=flat-square&logo=apachetomcat&logoColor=white" height="40" />
+
 
 
 
