@@ -172,7 +172,7 @@
 
  <b>Position</b> : Backend
 
- <b>Stack</b> : Spring Boot, JPA, EC2, RDS, MySQL, Querydsl
+ <b>Stack</b> : Spring Boot, Spring Data JPA, EC2, RDS, MySQL, Querydsl
 
  <b>Works</b> : 
 
