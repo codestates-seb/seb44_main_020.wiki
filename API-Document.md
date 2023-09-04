@@ -4,14 +4,6 @@
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 
-* 로그인
-
-![로그인](https://github.com/codestates-seb/seb44_main_020/assets/64067205/9a45a1ce-53d7-4683-b333-576c7d777cbe)
-
-* 로그아웃
-
-![로그아웃](https://github.com/codestates-seb/seb44_main_020/assets/64067205/bb3d2dd4-647c-42a8-af40-3403a9e5e3f7)
-
 * 회원 조회
 
 ![회원조회1](https://github.com/codestates-seb/seb44_main_020/assets/64067205/4cea801d-1a63-4b65-910f-475f693e9016)
