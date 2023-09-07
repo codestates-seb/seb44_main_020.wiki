@@ -19,7 +19,7 @@
 - [remove] : 삭제 작업<br>
 - [init] : 브랜치 초기화 및 초기 세팅<br>
 
-ex) [feat] Question Read 기능 구현<br>
+ex) [feat] Question 삭제 기능 구현<br>
 
 <br>
 
@@ -84,9 +84,11 @@ Date : 6월 30일(금)<br>
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 
-- main : 배포 브랜치<br>
-- dev :  dev 브랜치<br>
+- main : Master 브랜치<br>
+- dev :  Develop 브랜치<br>
 - feat : 기능 개발 브랜치<br>
+- fix : 에러 수정 브랜치<br>
+- refactor : 기능 수정 및 리팩토링 브랜치<br>
 
 ex) feat/yeonwoo/login
 
@@ -107,7 +109,9 @@ ex) feat/yeonwoo/login
 
 [FE/BE] (제목)<br>
 
-ex) [BE] JWT 구현<br>
+ex) <br>
+[FE] 메인 페이지 구현<br>
+[BE] 코멘트 구현<br>
 </details>
 
 <br> 
