@@ -19,7 +19,8 @@
 - [remove] : 삭제 작업<br>
 - [init] : 브랜치 초기화 및 초기 세팅<br>
 
-ex) [feat] Question 삭제 기능 구현<br>
+ex)<br> [feat] Question 삭제 기능 구현<br>
+[fix] Comment 추가 에러 해결 <br>
 
 <br>
 
@@ -33,8 +34,8 @@ ex) [feat] Question 삭제 기능 구현<br>
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 ex)<br> 
-[feat] 로그인 기능 추가<br><br>
-
+[feat] 로그인 기능 추가<br>
+[fix] 질문 삭제 에러 해결<br><br>
 
 ![keychanges](https://github.com/codestates-seb/seb44_main_020/assets/64067205/cfa7e7d5-055a-42d0-bbd4-07a275e60e81)
 
@@ -54,8 +55,9 @@ ex)<br>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
-ex) <br>[BE] JWT 구현<br>
-[FE] 마이페이지 구현<br>
+ex) <br>
+[FE] 마이 페이지 구현<br>
+[BE] JWT 구현<br>
 [ALL] 통합 테스트<br>
 
 ---------------------------------------------
@@ -87,10 +89,12 @@ Date : 6월 30일(금)<br>
 - main : Master 브랜치<br>
 - dev :  Develop 브랜치<br>
 - feat : 기능 개발 브랜치<br>
-- fix : 에러 수정 브랜치<br>
+- fix : 에러 해결 브랜치<br>
 - refactor : 기능 수정 및 리팩토링 브랜치<br>
 
-ex) feat/yeonwoo/login
+ex) <br> 
+feat/yeonwoo/login <br>
+fix/yeonwoo/comment <br>
 
 -----------------------------------------
 
@@ -107,11 +111,12 @@ ex) feat/yeonwoo/login
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
 
-[FE/BE] (제목)<br>
+[FE/BE/ALL] 내용 <br>
 
 ex) <br>
 [FE] 메인 페이지 구현<br>
 [BE] 코멘트 구현<br>
+[ALL] 통합 테스트<br>
 </details>
 
 <br> 
