@@ -1,5 +1,5 @@
 <details>
-<summary>MEMBER</summary>
+<summary>Member</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -23,7 +23,7 @@
 </details> <br>
 
 <details>
-<summary>QUESTION</summary>
+<summary>Question</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -54,7 +54,7 @@
 <br> 
 
 <details>
-<summary>ANSWER</summary>
+<summary>Answer</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -86,7 +86,7 @@
 <br> 
 
 <details>
-<summary>MOVIE</summary>
+<summary>Movie</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -114,7 +114,7 @@
 <br> 
 
 <details>
-<summary>COMMENT</summary>
+<summary>Comment</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
@@ -149,7 +149,7 @@
 <br> 
 
 <details>
-<summary>TO WATCH</summary>
+<summary>To Watch</summary>
 
 <!-- summary 아래 한칸 공백 두어야함 -->
 <br>
