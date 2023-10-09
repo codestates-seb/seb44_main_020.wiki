@@ -71,7 +71,7 @@
 <summary>7월 3일(월) - API 명세서 수정, 초기 세팅</summary>
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
-## Summary <br></br>
+## Summary 
 
 <br>
 
@@ -101,7 +101,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * 질문 수정 페이지를 추가하기로 결정했다.
@@ -118,7 +118,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * API 명세서 수정 요청 (toWatch-id -> movie-id)
@@ -136,7 +136,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * [FE] axios 유지, tsx -> tx 확장자 변경, next.js로 변경, redux-toolkit 유지
@@ -156,7 +156,7 @@
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
-## Summary <br>
+## Summary
 <br>
 
 * 질문 작성 페이지로 바로 이동하지 않고, 질문 리스트로 이동 후 글 작성으로 이동하도록 수정
@@ -178,7 +178,7 @@
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
-## Summary <br></br>
+## Summary 
 <br>
 
 * Sprint 1 종료, 각자 wiki에 회고 작성
@@ -204,7 +204,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * 게스트 모드를 만들어 따로 로그인 없이 모든 기능을 이용할 수 있도록 한다.
@@ -225,7 +225,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * 볼 영화에 추가하고, 코멘트를 남기면 본 영화에 추가되고 볼 영화는 삭제되어야 한다.
@@ -245,7 +245,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * 가능한 페이지네이션을 적용할 것
@@ -265,7 +265,7 @@
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
-## Summary <br>
+## Summary 
 <br>
 
 * Security 에러로 영화 상세 조회만 테스트 -> 성공
@@ -285,7 +285,7 @@
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
-## Summary <br></br>
+## Summary 
 <br>
 
 * 서버 배포 이후 테스트
@@ -312,7 +312,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * 질문 작성, 조회, 영화 필터 기능 테스트 성공
@@ -333,7 +333,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * AWS Data Transfer 사용량이 높게 나옴.
@@ -350,7 +350,7 @@
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
 
-## Summary <br>
+## Summary 
 <br>
 
 * 프론트 Vercel로 배포
@@ -369,7 +369,7 @@
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
-## Summary <br>
+## Summary 
 <br>
 
 * EC2 HTTPS 설정을 위해 도메인을 가비아에서 구매
@@ -392,7 +392,7 @@
 
 <!-- Summary 아래 한칸 공백 두어야함 -->
 
-## Summary <br></br>
+## Summary 
 <br>
 
 * 제출해야 할 과제 나눠서 작업하기
